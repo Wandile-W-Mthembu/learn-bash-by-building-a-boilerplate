@@ -281,3 +281,13 @@ find -name footer.jpeg
 mv images/footer.jpeg client/assets/images
 find client/assets/images
 rmdir images
+cd images
+ls --color=auto
+rm background.jpg
+rmdir images
+cd website
+cd ..
+rmdir images
+clear
+__vsc_prompt_cmd_original
+cd images
