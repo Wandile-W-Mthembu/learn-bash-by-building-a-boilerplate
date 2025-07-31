@@ -302,3 +302,4 @@ cd ..
 cd ..
 clear
 mv CodeAlly.svg client/assets/icons
+find
