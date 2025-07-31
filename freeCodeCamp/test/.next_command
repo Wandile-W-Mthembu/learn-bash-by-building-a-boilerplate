@@ -63,3 +63,4 @@ cd src
 pwd
 cd /workspace/project/freeCodeCamp/node_modules/has/src
 more index.js
+cd /workspace/project/freeCodeCamp/node_modules/has
