@@ -360,3 +360,6 @@ cp -r toms-website
 ls --color=auto
 find toms-website
 clear
+cp website-boilerplate -r toms-website
+find toms-website
+clear
