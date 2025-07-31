@@ -244,3 +244,13 @@ __vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
 trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 mv styles.css client/src
+website
+clear
+cd website
+find
+mv styles.css client/src
+mv index.html client/src
+my index.js client/src
+mv index.js client/src
+clear
+find
