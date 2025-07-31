@@ -254,3 +254,4 @@ my index.js client/src
 mv index.js client/src
 clear
 find
+find client
