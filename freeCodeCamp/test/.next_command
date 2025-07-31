@@ -332,3 +332,4 @@ find client/assets/fonts
 rm --help
 rm -r fonts
 ls --color=auto
+clear
