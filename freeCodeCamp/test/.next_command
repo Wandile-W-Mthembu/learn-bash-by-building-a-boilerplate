@@ -294,3 +294,11 @@ cd images
 clear
 ls --color=auto
 mkdir client/assets
+mkdir client/assets/icons
+cd client/assets
+ls --color=auto
+clear
+cd ..
+cd ..
+clear
+mv CodeAlly.svg client/assets/icons
