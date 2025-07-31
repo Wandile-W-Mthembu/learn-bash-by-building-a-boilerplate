@@ -333,3 +333,10 @@ rm --help
 rm -r fonts
 ls --color=auto
 clear
+find client/assets/icons
+find client/assets/fonts
+rm roboto-bold.woff
+ls --color=auto
+clear
+touch package.json
+touch server.js
