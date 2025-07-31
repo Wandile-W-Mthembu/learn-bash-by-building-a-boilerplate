@@ -35,3 +35,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello terminal
 echo hello terminal
 ls --color=auto
+cd freeCodeCamp
