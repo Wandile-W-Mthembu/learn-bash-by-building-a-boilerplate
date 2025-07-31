@@ -67,3 +67,4 @@ cd /workspace/project/freeCodeCamp/node_modules/has
 cd /workspace/project/freeCodeCamp/node_modules
 cd ../..
 ls --color=auto
+clear
