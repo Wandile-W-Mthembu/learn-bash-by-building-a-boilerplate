@@ -322,3 +322,5 @@ __vsc_prompt_cmd_original
 touch roboto-bold.woff
 ls --color=auto
 clear
+ls --color=auto
+cd ../../..
