@@ -330,3 +330,4 @@ find client/assets/fonts
 touch client/assets/fonts/lato-light.ttf
 find client/assets/fonts
 rm --help
+rm -r fonts
