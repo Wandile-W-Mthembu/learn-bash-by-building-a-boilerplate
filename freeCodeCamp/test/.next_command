@@ -363,3 +363,4 @@ clear
 cp website-boilerplate -r toms-website
 find toms-website
 clear
+echo goodbye terminal
