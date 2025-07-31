@@ -347,3 +347,4 @@ echo I finished the boilerplate!
 echo one more thing...
 echo I made this boilerplate text >> README.md
 more README.md
+echo from the command line text >> README.md
