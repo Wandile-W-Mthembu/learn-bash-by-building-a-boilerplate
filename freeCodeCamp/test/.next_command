@@ -365,3 +365,11 @@ find toms-website
 clear
 echo goodbye terminal
 exit
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n afcb463e-10fd-4fd6-92d6-3aec3ec5be09
+cat /proc/self/environ
+echo -n afcb463e-10fd-4fd6-92d6-3aec3ec5be09
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+'/vscode/vscode-server/bin/linux-x64/488a1f239235055e34e673291fb8d8c810886f81/node' -p '"e65152b30361" + JSON.stringify(process.env) + "e65152b30361"'
